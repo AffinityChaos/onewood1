@@ -1,98 +1,78 @@
-<header class="section page-header context-dark">
+<header>
 
-        <div class="rd-navbar-wrap rd-navbar-wrap-mod-1">
-            <nav class="rd-navbar rd-navbar-classic" data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fixed" data-md-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-fixed" data-lg-device-layout="rd-navbar-fixed" data-xl-layout="rd-navbar-static" data-xl-device-layout="rd-navbar-static" data-xxl-layout="rd-navbar-static" data-xxl-device-layout="rd-navbar-static" data-lg-stick-up-offset="46px" data-xl-stick-up-offset="46px" data-xxl-stick-up-offset="46px" data-lg-stick-up="true" data-xl-stick-up="true" data-xxl-stick-up="true">
-              <div class="rd-navbar-collapse-toggle rd-navbar-fixed-element-1" data-rd-navbar-toggle=".rd-navbar-collapse"><span></span></div>
-              <div class="rd-navbar-aside-outer">
-                  <div class="rd-navbar-aside">
-                      <!--RD Navbar Panel-->
-                      <div class="rd-navbar-panel">
-                          <!--RD Navbar Toggle-->
-                          <button class="rd-navbar-toggle" data-rd-navbar-toggle=".rd-navbar-nav-wrap"><span></span></button>
-                          <!--RD Navbar Brand-->
-                          <div class="rd-navbar-brand">
-                              <!--Brand-->
-                              <a class="brand" href="index.php">
-                                <img class="brand-logo-dark" src="./assets/logo/One_wood.png" alt="" width="167" height="45" />
-                                <img class="brand-logo-light" src="./assets/logo/onewood_white.png" alt="" width="167" height="45" />
-                              </a>
-                          </div>
-                          <ul class="list-inline list-inline-md rd-navbar-list-desktop">
-                              <li><a class="icon icon-sm novi-icon link-white text-middle fa-instagram" href="https://www.instagram.com/onewood_surface/"></a></li>
-                              <li><a class="icon icon-sm novi-icon link-white text-middle fa-facebook-f" href=" https://www.facebook.com/onewoodsurfaces"></a></li>
-                              <li><a class="icon icon-sm novi-icon link-white text-middle fa-linkedin" href="https://www.linkedin.com/company/onewoodsurfaces/"></a></li>
-                            
-                          </ul>
-                      </div>
-                  </div>
-              </div>
-                <div class="rd-navbar-main-outer" style="background-color: #461f0087;">
-                  <div class="rd-navbar-main">
-                        <div class="rd-navbar-main-element">
-                            <div class="rd-navbar-nav-wrap">
-                              <ul class="rd-navbar-nav">
-                                
-                                <li class="rd-nav-item"><a class="rd-nav-link" href="index.php">  Home </a>
-                                  
-                                </li>
+    <div class="upper-header">
+        <div class="d-flex justify-content-between">
+            <div class="header-contact-info">
 
-
-                                <li class="rd-nav-item"><a class="rd-nav-link" href="veneer.php"> Veneer </a>  
-                                </li>
-
-                                    <!---
-
-                                  <li class="rd-nav-item"><a class="rd-nav-link" href="#"> Veneer <i class="fa-light fa-angle-down" style="color: #ffffff;"></i></a>
-
-                                    <ul class="rd-menu rd-navbar-dropdown" style="width:300px; background-color: #461f0087; border: none;" >
-                                      <li class="rd-dropdown-item"><a class="rd-dropdown-link" style="color: #fff;" href="#"> Natural & Smoke Veneers </a>
-                                          <ul class="rd-menu rd-navbar-dropdown" style="width:300px; background-color: #461f0087; border: none;">
-                                            <li class="rd-dropdown-item"><a class="rd-dropdown-link" style="color: #fff;" href="#" > Natural Veneers  </a></li>
-                                            <li class="rd-dropdown-item"><a class="rd-dropdown-link" style="color: #fff;" href="#"> Smoke Veneers </a></li>
-                                          </ul>
-                                        </li>
-                                      <li class="rd-dropdown-item"><a class="rd-dropdown-link" style="color: #fff;" href="#" > Dyed Veneers</a></li>
-                                      <li class="rd-dropdown-item"><a class="rd-dropdown-link" style="color: #fff;"  href="#">Hybrid Veneers   </a></li>
-                                      <li class="rd-dropdown-item"><a class="rd-dropdown-link" style="color: #fff;"  href="#"> Embossed Veneers </a></li>
-                                    </ul> 
-                                  </li>
-
-
-                                  <li class="rd-nav-item"><a class="rd-nav-link" href="#"> Wood panels <i class="fa-light fa-angle-down" style="color: #ffffff;"></i></a>
-                                    <ul class="rd-menu rd-navbar-dropdown" style="width:300px; background-color: #461f0087; border: none;">
-                                      <li class="rd-dropdown-item"><a class="rd-dropdown-link" style="color: #fff;" href="#"> solid wood  </a></li>
-                                      <li class="rd-dropdown-item"><a class="rd-dropdown-link"  style="color: #fff;" href="#"> Flute textured woods  </a></li>
-                                    </ul>
-                                  </li>
-
-                                  -->
-
-
-                                <li class="rd-nav-item"><a class="rd-nav-link" href="doors.php"> Doors </a>  </li>
-                                <li class="rd-nav-item"><a class="rd-nav-link" href="wood-panel.php"> Wood panels </a>  </li>
-                                <li class="rd-nav-item"><a class="rd-nav-link" href="plywood-blockbaord.php"> Plywood & Blockbaord </a>  </li>
-                                <li class="rd-nav-item"><a class="rd-nav-link" href="stone-veneer.php"> Stone Veneers </a>  </li>
-                                <li class="rd-nav-item"><a class="rd-nav-link" href="contact-us.php"> Contact Us </a>  </li>
-                                
-                              </ul>
-                          
-                      
-                            </div>
-                        </div>
-                        <div class="rd-navbar-collapse rd-navbar-phone-wrap">
-                  <div class="rd-navbar-phone"><span>Call Us:</span>
-                      <a class="link-white" href="tel:+917014981576">+91 70149 81576</a>
-                  </div>
-                  <ul class="list-inline list-inline-md rd-navbar-list-mobile">
-                      <li><a class="icon icon-sm novi-icon link-white text-middle fa-instagram" href=" https://www.instagram.com/onewood_surface/"></a></li>
-                      <li><a class="icon icon-sm novi-icon link-white text-middle fa-facebook-f" href=" https://www.facebook.com/onewoodsurfaces"></a></li>
-                      <li><a class="icon icon-sm novi-icon link-white text-middle fa-linkedin" href="https://www.linkedin.com/company/onewoodsurfaces/"></a></li>
-
-                  </ul>
-                        </div>
-                    </div>
-                
+            </div>
+            <div class="header-contact-info">
+                <div class="d-flex align-items-center justify-content-center gap-md-3">
+                    <p><i class="fa-solid fa-phone"></i> <a href="tel:+917014981576">+91 70149 81576</a></p>|
+                    <p class="mt-0"><i class="fa-solid fa-envelope"></i> <a
+                            href="tel:info@onewoodsurfaces.com">info@onewoodsurfaces.com</a></p>|
+                    <p class="mt-0"><i class="fa-solid fa-location-dot"></i><a href="">1/68, Timber market, Kirti
+                            Nagar, Block I, Ware Housing Scheme, Kirti Nagar, Delhi</a></p>
                 </div>
-            </nav >
-        </div >
-</header >
+            </div>
+
+
+        </div>
+    </div>
+    <div class="header">
+
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="logo">
+                <img src="./assets/logo/onewood_white.png" alt="">
+            </div>
+            <nav class="gap-5 desktop-header-nav">
+                <a href="index.php" class="nav-link">Home</a>
+                <a href="" class="nav-link">About Us</a>
+                <div class="nav-link" id="dropdown-wrapper">
+                    <span>Products<i class="fa-solid fa-angle-down js-angle-down"></i></span>
+
+
+                    <div class="dropdown" id="dropdown">
+                        <a href="" class="nav-link">Laminate</a>
+                        <a href="" class="nav-link">Veneer</a>
+                        <a href="" class="nav-link">Flush Door</a>
+                        <a href="" class="nav-link">Flexible Ply</a>
+                        <a href="" class="nav-link">Plywood</a>
+                    </div>
+                </div>
+                <a href="" class="nav-link">News & Insights</a>
+                <a href="contact-us.php" class="nav-link">Contact Us</a>
+            </nav>
+            <div class="social-media">
+                <a href="https://www.facebook.com/onewoodsurfaces" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/onewood_surface/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+            <div class="hamburger js-hamburger-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+    </div>
+</header>
+<div class="js-mobile-navbar mobile-navbar">
+    <div class="mobile-nav">
+        <nav class="gap-5">
+            <a href="index.php" class="nav-link">Home</a>
+            <a href="" class="nav-link">About Us</a>
+            <a href="" class="nav-link">Laminate</a>
+            <a href="" class="nav-link">Veneer </a>
+            <a href="" class="nav-link">Flush Door</a>
+            <a href="" class="nav-link">Flexible Ply</a>
+            <a href="" class="nav-link">Plywood</a>
+            <a href="" class="nav-link">Stone Veneers</a>
+
+            <a href="" class="nav-link">News & Insights</a>
+            <a href="contact-us.php" class="nav-link">Contact Us</a>
+        </nav>
+        <div class="social-media">
+            <a href="https://www.facebook.com/onewoodsurfaces" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/onewood_surface/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </div>
+</div>

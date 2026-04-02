@@ -1,4 +1,4 @@
-const swiper = new Swiper('.hero-swiper', {
+const heroSwiper = new Swiper('.hero-swiper', {
     loop: true,
 
     pagination: {
@@ -73,3 +73,4 @@ const testimonialSwiper = new Swiper('.testimonial-Swiper', {
         }
     }
 });
+

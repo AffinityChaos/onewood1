@@ -24,14 +24,14 @@ dropdownWrapper.addEventListener('click', (e) => {
 // CLICK OUTSIDE
 document.addEventListener('click', (e) => {
     if (!dropdownWrapper.contains(e.target)) {
-        dropdown.classList.add('d-none');
+        dropdown.classList.remove('show');
     }
 });
 
 // ESC CLOSE
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-        dropdown.classList.add('d-none');
+        dropdown.classList.add('show');
     }
 });
 

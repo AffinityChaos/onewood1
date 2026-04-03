@@ -1295,6 +1295,24 @@ h5 {
     border: 1px solid #141414;
 }
 
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-itm {
+    display: flex;
+    width: 100%;
+    height: 460px;
+}
+
+.gallery-itm img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .gallery-grid {
     padding: 0 4px;
     display: grid;
@@ -1317,6 +1335,7 @@ h5 {
 
 .specification-card {
     display: flex;
+    height: 100%;
     gap: 20px;
     border: 1px solid #dddddd5f;
     padding: 32px 32px;
@@ -1491,6 +1510,14 @@ h5 {
     .gallery-grid {
         gap: 12px;
         grid-template-columns: repeat(2, 1fr);
+    }
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 10px;
+        gap:12px;
+    }
+    .gallery-itm {
+        height: 260px;
     }
 }
 

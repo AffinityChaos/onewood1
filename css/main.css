@@ -242,6 +242,40 @@ header .logo img {
     background-color: rgba(0, 0, 0, 0.4);
 }
 
+.hero-top {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: radial-gradient(circle at 10% 50%, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.1) 60%, transparent 100%);
+}
+
+.hero-content {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 720px;
+    /* transform: translate(-50%, -50%); */
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 40px 0 0 150px;
+}
+
+.hero-content h2 {
+    font-size: 48px !important;
+    text-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    margin-bottom: 32px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    max-width: 450px;
+    text-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+
+}
+
 /* Smooth cinematic zoom */
 @keyframes smoothZoom {
     0% {
@@ -1511,17 +1545,28 @@ h5 {
         gap: 12px;
         grid-template-columns: repeat(2, 1fr);
     }
+
     .gallery {
         grid-template-columns: repeat(2, 1fr);
         padding: 0 10px;
-        gap:12px;
+        gap: 12px;
     }
+
     .gallery-itm {
         height: 260px;
     }
 }
 
 @media (max-width:768px) {
+    .hero-content {
+        width: 100%;
+        padding: 20px;
+        align-items: center;
+        text-align: center;
+    }
+    .hero-content h2 {
+        font-size: 24px !important;
+    }
     .col-lg-6 {
         padding: 0 10px;
     }
